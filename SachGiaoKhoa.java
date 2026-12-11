@@ -72,6 +72,7 @@ public class SachGiaoKhoa extends Sach {
 
     // Sách mới: thành tiền = số lượng * đơn giá
     // Sách cũ: thành tiền = số lượng * đơn giá * 50%
+    @Override
     public double tinhThanhTien() {
         if (tinhTrang.equalsIgnoreCase("moi")) {
             return getSoLuong() * donGia;

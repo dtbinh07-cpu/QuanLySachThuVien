@@ -1,4 +1,4 @@
-public class Sach   {
+public abstract class Sach implements IThanhtien {
     private String maSach;
     private String tieude;
     private String tacgia;

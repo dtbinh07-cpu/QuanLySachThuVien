@@ -71,6 +71,7 @@ public class SachThamKhao extends Sach {
     }
 
     // Thành tiền = số lượng * đơn giá + thuế
+    @Override
     public double tinhThanhTien() {
         return getSoLuong() * donGia + thue;
     }
